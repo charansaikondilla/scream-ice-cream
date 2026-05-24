@@ -1,0 +1,6 @@
+{
+  "name": "Scream Ice Cream",
+  "description": "Interactive 3D experience where you scream to fill your ice cream with chocolate!",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
